@@ -1,0 +1,6 @@
+langgraph==0.1.4
+langchain==0.1.16
+langchain-community==0.0.36
+transformers==4.40.0
+torch==2.2.2
+huggingface-hub==0.22.2
